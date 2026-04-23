@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Препараты - HelpMed.Kg</title>
+    <!-- Иконка сайта (Аватарка в браузере) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F28AA1'%3E%3Cpath d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="header-left">
+                <div class="logo">
+                    <a href="index.html">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="var(--secondary-color)"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <span><span class="help">Help</span><span class="med">Med.Kg</span></span>
+                    </a>
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="doctors.html">Врачи</a></li>
+                        <li><a href="clinics.html">Клиники</a></li>
+                        <li><a href="drugs.html" class="active">Препараты</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header-right">
+                <div class="header-actions">
+                    <button class="btn-outline" id="registerBtn">Регистрация</button>
+                </div>
+                <div class="burger-menu" id="burger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-main container" style="padding-top: 40px;">
+        <h1 class="page-title">Медицинские Препараты</h1>
+        
+        <div class="page-header-actions">
+             <input type="text" id="drugSearch" placeholder="Фильтр по названию препарата...">
+        </div>
+
+        <div class="cards-grid" id="drugs-list">
+            <!-- Drug Cards -->
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Парацетамол 500 мг</h3>
+                </div>
+                <p class="description">Универсальное обезболивающее и жаропонижающее средство.</p>
+                <p class="usage"><strong>Применение:</strong> При головной боли, высокой температуре.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Неман-Фарм, Аптека №1</p>
+                <p class="price"><strong>Цена:</strong> ~ 25 сом</p>
+            </div>
+            
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Нурофен Форте</h3>
+                </div>
+                <p class="description">Эффективное противовоспалительное, болеутоляющее средство (ибупрофен).</p>
+                <p class="usage"><strong>Применение:</strong> Мышечные боли, зубная и менструальная боль.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Фармамир, Санофи Фарм</p>
+                <p class="price"><strong>Цена:</strong> ~ 350 сом</p>
+            </div>
+
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Амоксиклав 1000 мг</h3>
+                </div>
+                <p class="description">Антибиотик широкого спектра действия нового поколения.</p>
+                <p class="usage"><strong>Применение:</strong> Бактериальные инфекции дыхательных путей.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Неман-Фарм, Лекарь</p>
+                <p class="price"><strong>Цена:</strong> ~ 650 сом</p>
+            </div>
+
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Терафлю Экстра</h3>
+                </div>
+                <p class="description">Комбинированный препарат для лечения симптомов простуды.</p>
+                <p class="usage"><strong>Применение:</strong> Симптомы ОРЗ и простуды (озноб, насморк, температура).</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Во всех крупных аптеках</p>
+                <p class="price"><strong>Цена:</strong> ~ 450 сом / упаковка</p>
+            </div>
+
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Супрастин 25 мг</h3>
+                </div>
+                <p class="description">Проверенное антигистаминное (противоаллергическое) средство.</p>
+                <p class="usage"><strong>Применение:</strong> Аллергические реакции, крапивница, зуд.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Фармамир, Лекарь</p>
+                <p class="price"><strong>Цена:</strong> ~ 180 сом</p>
+            </div>
+
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Омез 20 мг</h3>
+                </div>
+                <p class="description">Препарат, снижающий кислотность желудка.</p>
+                <p class="usage"><strong>Применение:</strong> Язва желудка, изжога, гастрит.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Неман-Фарм</p>
+                <p class="price"><strong>Цена:</strong> ~ 220 сом</p>
+            </div>
+
+            <!-- Новые препараты -->
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Смекта (порошок)</h3>
+                </div>
+                <p class="description">Препарат против диареи, адсорбирует токсины в кишечнике.</p>
+                <p class="usage"><strong>Применение:</strong> Расстройства ЖКТ, отравления.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Лекарь, Аптека №1</p>
+                <p class="price"><strong>Цена:</strong> ~ 300 сом / 10 пакетиков</p>
+            </div>
+
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Кетанов 10 мг</h3>
+                </div>
+                <p class="description">Сильнодействующий обезболивающий препарат.</p>
+                <p class="usage"><strong>Применение:</strong> Острые боли после травм и операций, зубная боль.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Во всех аптеках (по рецепту)</p>
+                <p class="price"><strong>Цена:</strong> ~ 150 сом</p>
+            </div>
+
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Лоратадин 10 мг</h3>
+                </div>
+                <p class="description">Противоаллергическое средство второго поколения (не вызывает сонливости).</p>
+                <p class="usage"><strong>Применение:</strong> Сезонная аллергия, насморк.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Неман-Фарм, Санофи Фарм</p>
+                <p class="price"><strong>Цена:</strong> ~ 120 сом</p>
+            </div>
+
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Нимесил (гранулы)</h3>
+                </div>
+                <p class="description">Нестероидный противовоспалительный препарат широкого спекта с быстрым действием.</p>
+                <p class="usage"><strong>Применение:</strong> Сильные боли в спине, суставах, зубная боль.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Фармамир, Лекарь</p>
+                <p class="price"><strong>Цена:</strong> ~ 550 сом / коробка</p>
+            </div>
+            
+            <div class="card entity-card">
+                <div class="entity-header">
+                    <h3>Кардиомагнил</h3>
+                </div>
+                <p class="description">Препарат для профилактики тромбозов и сердечно-сосудистых заболеваний.</p>
+                <p class="usage"><strong>Применение:</strong> Разжижение крови, поддержка сердца.</p>
+                <p class="pharmacies"><strong>Где купить:</strong> Неман-Фарм</p>
+                <p class="price"><strong>Цена:</strong> ~ 280 сом</p>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contacts">
+        <div class="container footer-container">
+            <div>
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="var(--secondary-color)"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    <span><span class="help">Help</span><span class="med">Med.Kg</span></span>
+                </div>
+                <p>Ваш надежный медицинский помощник с 2016 года.</p>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>📍 г. Бишкек, пр. Манаса, 40 (Бизнес Центр)</p>
+                <p>📞 +996 (550) 99-88-77</p>
+                <p>✉️ support@helpmed.kg</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 HelpMed.Kg. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Registration -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn close-reg-btn">&times;</span>
+            <h2 style="color: var(--primary-bg); margin-bottom: 20px;">Регистрация</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="reg-name">Ваше имя</label>
+                    <input type="text" id="reg-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email</label>
+                    <input type="email" id="reg-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Пароль</label>
+                    <input type="password" id="reg-password" required>
+                </div>
+                <button type="submit" class="btn-primary">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

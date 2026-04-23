@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpMed.Kg - Ведущий медицинский портал</title>
+    <!-- Иконка сайта (Аватарка в браузере) -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23F28AA1'%3E%3Cpath d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="header-left">
+                <div class="logo">
+                    <a href="index.html">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="var(--secondary-color)"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <span><span class="help">Help</span><span class="med">Med.Kg</span></span>
+                    </a>
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html" class="active">Главная</a></li>
+                        <li><a href="doctors.html">Врачи</a></li>
+                        <li><a href="clinics.html">Клиники</a></li>
+                        <li><a href="drugs.html">Препараты</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header-right">
+                <div class="header-actions">
+                    <button class="btn-outline" id="registerBtn">Регистрация</button>
+                </div>
+                <div class="burger-menu" id="burger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1 style="display: flex; align-items: center; justify-content: center; gap: 15px;">
+                    <img src="ferret_nurse_1.jpg" alt="Mascot" style="width: 60px; height: 60px; border-radius: 50%; border: 2px solid var(--white);">
+                    Надежная медицина стала ближе
+                    <img src="ferret_nurse_2.jpg" alt="Mascot" style="width: 60px; height: 60px; border-radius: 50%; border: 2px solid var(--white);">
+                </h1>
+                <p>Ваш личный помощник в поиске лучших специалистов, клиник и необходимых препаратов по всему Кыргызстану.</p>
+            </div>
+        </section>
+
+        <!-- Описание нашей компании -->
+        <section class="about-us container">
+            <h2 class="section-title">О нашей компании</h2>
+            <div class="about-content">
+                <p><strong>HelpMed.Kg</strong> — это инновационный медицинский сервис, созданный для того, чтобы объединить пациентов и лучших специалистов здравоохранения. Мы работаем на рынке цифровой медицины уже более 10 лет, предоставляя проверенную и актуальную информацию. Наша миссия — сделать качественную медицину доступной, удобной и прозрачной для каждого жителя.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <h3>10+</h3>
+                        <p>лет стажа работы</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>800+</h3>
+                        <p>проверенных врачей</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>150+</h3>
+                        <p>лучших клиник</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Почему выбирают HelpMed.Kg -->
+        <section class="how-it-works container">
+            <h2 class="section-title">Почему выбирают HelpMed.Kg</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">🩺</div>
+                    <h3>Проверенные врачи</h3>
+                    <p>Все специалисты проходят проверку дипломов и лицензий.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">📅</div>
+                    <h3>Онлайн запись за 1 минуту</h3>
+                    <p>Запишитесь к врачу без звонков и очередей.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">⭐</div>
+                    <h3>Реальные отзывы пациентов</h3>
+                    <p>Читайте отзывы и выбирайте лучшего специалиста.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">📍</div>
+                    <h3>Клиники рядом с вами</h3>
+                    <p>Находите врачей и медицинские центры поблизости.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Часто задаваемые вопросы (FAQ) -->
+        <section class="container" style="margin-bottom: 80px;">
+            <h2 class="section-title">Часто задаваемые вопросы</h2>
+            <div class="faq-section">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Как проверить, достоверны ли отзывы?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p style="padding-top: 10px;">Все отзывы на HelpMed.Kg проходят обязательную модерацию. Оставить отзыв о враче или клинике могут только зарегистрированные пользователи, которые реально записывались на прием через наш портал.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Платно ли использовать сервис для записи?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p style="padding-top: 10px;">Для пациентов использование сервиса HelpMed.Kg абсолютно бесплатно. Вы платите только за саму консультацию или услуги в клинике по их официальному прайс-листу.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Могу ли я отменить запись?</span>
+                        <span class="icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p style="padding-top: 10px;">Да, вы можете отменить свою запись через личный кабинет (если вы зарегистрированы) или позвонив нам напрямую по номеру поддержки. Рекомендуем отменять запись минимум за 2 часа до приема.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <div class="container footer-container">
+            <div>
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="var(--secondary-color)"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    <span><span class="help">Help</span><span class="med">Med.Kg</span></span>
+                </div>
+                <p>Ваш надежный медицинский помощник с 2016 года.</p>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>📍 г. Бишкек, пр. Манаса, 40 (Бизнес Центр)</p>
+                <p>📞 +996 (550) 99-88-77</p>
+                <p>✉️ support@helpmed.kg</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 HelpMed.Kg. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Registration -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn close-reg-btn">&times;</span>
+            <h2 style="color: var(--primary-bg); margin-bottom: 20px;">Регистрация</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="reg-name">Ваше имя</label>
+                    <input type="text" id="reg-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email</label>
+                    <input type="email" id="reg-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Пароль</label>
+                    <input type="password" id="reg-password" required>
+                </div>
+                <button type="submit" class="btn-primary">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Form -->
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Запись на прием</h2>
+            <form id="appointmentForm">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Номер телефона</label>
+                    <input type="tel" id="phone" value="+996 " required>
+                </div>
+                <div class="form-group">
+                    <label for="target">Врач/Клиника</label>
+                    <input type="text" id="target" readonly>
+                </div>
+                <button type="submit" class="btn-primary">Записаться</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
